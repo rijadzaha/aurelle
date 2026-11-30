@@ -60,6 +60,11 @@ How every Aurelle walkthrough video is made. Read this first in any new session.
 - People have short attention: drone 3–4 s max, no slow 10 s shots. Most clips
   5 s, then trim and speed up in the edit.
 - Never the same motion twice in a row (not only push-ins).
+- Inside the home it must feel like WALKING: forward at eye height. No sideways
+  slides or turning on the spot as the main move.
+- Chain the clips: each new clip starts on the LAST FRAME of the clip before
+  (download it, upload as start image), end image = the next real photo. Then the
+  camera never jumps between spots.
 - Outside to inside is one walk: automatic/glass doors may open if they are real
   (check the photos), then blend toward the lifts. No separate still-ish pieces.
 - Check door moments: the camera must go through the door, not through glass or

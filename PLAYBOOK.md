@@ -71,6 +71,13 @@ How every Aurelle walkthrough video is made. Read this first in any new session.
   walls. If it doesn't, cut that part and blend while moving.
 - Photos can come from another floor (check flat numbers on signs). Don't show
   another floor's view as the flat's view.
+- Pace like the filmed competition (eignamyndbönd.is): fast, about 1 minute,
+  every shot short so it holds attention.
+- Room changes: a quick push/whip of the camera to the side (e.g. right), and
+  the next shot starts already moving in the new room. Use this instead of slow
+  fades.
+- What we do better: we can show a whole space, e.g. a full 180° turn to reveal
+  a room, without a filming visit. Use it as a highlight, not the main move.
 
 ## Checklist
 

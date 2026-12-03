@@ -76,6 +76,11 @@ How every Aurelle walkthrough video is made. Read this first in any new session.
 - Room changes: a quick push/whip of the camera to the side (e.g. right), and
   the next shot starts already moving in the new room. Use this instead of slow
   fades.
+- Structure: the FIRST ~30 SECONDS must feel like one walkthrough. Use only photos
+  that connect visually (you can see the next room from the previous one) and
+  chain them. Necessary rooms that don't connect (master bedroom, bedrooms,
+  bathroom) go on the side and come at the END as their own short shots.
+  Skip photos that are neither connected nor necessary.
 - What we do better: we can show a whole space, e.g. a full 180° turn to reveal
   a room, without a filming visit. Use it as a highlight, not the main move.
 
